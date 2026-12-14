@@ -1,1 +1,1 @@
-# red-hat-course
+# red-hat-exercieses 1
