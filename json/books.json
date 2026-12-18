@@ -1,0 +1,18 @@
+[
+    {
+        "title": "Harry Potter",
+        "year": 1997,
+        "pages": 300,
+        "language": "English",
+        "author": "J.K. Rowling",
+        "country": "UK"
+    },
+    {
+        "title": "The Hobbit",
+        "year": 1937,
+        "pages": 310,
+        "language": "English",
+        "author": "J.R.R. Tolkien",
+        "country": "UK"
+    }
+]
